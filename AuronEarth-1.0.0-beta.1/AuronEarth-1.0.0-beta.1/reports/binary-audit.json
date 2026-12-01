@@ -1,0 +1,14 @@
+{
+  "changedEntries": [
+    "com/auronmc/auronearth/AuronEarthPlugin.class",
+    "com/auronmc/auronearth/DatasetDownload.class",
+    "com/auronmc/auronearth/GlobalBiomes.class",
+    "plugin.yml"
+  ],
+  "addedEntries": [],
+  "removedEntries": [],
+  "unchangedPriorClasses": 153,
+  "priorJarSha256": "ea20633f71d08af394311f1941e7323edc5e2bfa41ec5b1e73997718b139d0bc",
+  "fixedJarSha256": "8b8fe4f2a5b305dcf6198321c46fbb1da118e30f09d8111b313e34c7f19b113c",
+  "geographyCsvIdentical": true
+}

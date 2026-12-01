@@ -1,0 +1,57 @@
+C:\Users\DELL\Documents\Codex\2026-11-23\new-chat\earth-readiness\src\main\java\com\auronmc\auronearth\AuronEarthPlugin.java:149: warning: [removal] keepSpawnLoaded(@org.jetbrains.annotations.NotNull TriState) in WorldCreator has been deprecated and marked for removal
+                                World restored=savedCreator(name).generator(g).generateStructures(g.structuresEnabled()).keepSpawnLoaded(net.kyori.adventure.util.TriState.FALSE).createWorld();
+                                                                                                                        ^
+C:\Users\DELL\Documents\Codex\2026-11-23\new-chat\earth-readiness\src\main\java\com\auronmc\auronearth\AuronEarthPlugin.java:663: warning: [removal] getKey() in Structure has been deprecated and marked for removal
+            if(current.villagePlacement!=null&&!current.villagePlacement.allows(current.terrain,event.getStructure().getKey().getKey(),event.getBoundingBox())){event.setCancelled(true);current.structureRejections.increment();return;}
+                                                                                                                    ^
+C:\Users\DELL\Documents\Codex\2026-11-23\new-chat\earth-readiness\src\main\java\com\auronmc\auronearth\AuronEarthPlugin.java:665: warning: [removal] getKey() in Structure has been deprecated and marked for removal
+            if(current.polish!=null&&!CoastStructures.allows(current.terrain,current.polish,event.getStructure().getKey().getKey(),event.getBoundingBox())){event.setCancelled(true);current.structureRejections.increment();}
+                                                                                                                ^
+C:\Users\DELL\Documents\Codex\2026-11-23\new-chat\earth-readiness\src\main\java\com\auronmc\auronearth\AuronEarthPlugin.java:798: warning: [removal] keepSpawnLoaded(@org.jetbrains.annotations.NotNull TriState) in WorldCreator has been deprecated and marked for removal
+                    CreationMessages.stage(name,"Stage 3/4: opening the Minecraft world");World world=new WorldCreator(name).seed(prepared.seed()).generator(g).generateStructures(g.structuresEnabled()).keepSpawnLoaded(net.kyori.adventure.util.TriState.FALSE).createWorld();
+                                                                                                                                                                                                         ^
+C:\Users\DELL\Documents\Codex\2026-11-23\new-chat\earth-readiness\src\main\java\com\auronmc\auronearth\AuronEarthPlugin.java:882: warning: [removal] keepSpawnLoaded(@org.jetbrains.annotations.NotNull TriState) in WorldCreator has been deprecated and marked for removal
+                CreationMessages.stage(name,"Stage 3/4: opening the Minecraft world");World w=new WorldCreator(name).generator(g).generateStructures(g.structuresEnabled()).keepSpawnLoaded(net.kyori.adventure.util.TriState.FALSE).createWorld();if(w==null||getServer().getWorld(name)==null||w.getGenerator()!=g)throw new IllegalStateException("World creation failed");
+                                                                                                                                                                           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+5 warnings
+BUILD SUCCESSFUL: AuronEarth-1.0-RC2-readiness.jar (universal 500/1000 generation; release candidate)
+PASS: 70 source-policy/cave-column/legacy-lock assertions; offline, not live Paper.
+PASS: 877 RC2 eligibility, generation epoch assertions.
+scale=500 kind=0 policy=9 bed_gaps=0 reads=6656 writes=512
+scale=500 kind=0 policy=10 bed_gaps=0 reads=6656 writes=512
+scale=500 kind=0 policy=11 bed_gaps=0 reads=6656 writes=512
+scale=500 kind=3 policy=9 bed_gaps=0 reads=2304 writes=512
+scale=500 kind=3 policy=10 bed_gaps=0 reads=2304 writes=512
+scale=500 kind=3 policy=11 bed_gaps=0 reads=2304 writes=512
+scale=500 kind=2 policy=9 bed_gaps=0 reads=2304 writes=512
+scale=500 kind=2 policy=10 bed_gaps=0 reads=2304 writes=512
+scale=500 kind=2 policy=11 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=0 policy=9 bed_gaps=0 reads=6656 writes=512
+scale=1000 kind=0 policy=10 bed_gaps=0 reads=6656 writes=512
+scale=1000 kind=0 policy=11 bed_gaps=0 reads=6656 writes=512
+scale=1000 kind=3 policy=9 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=3 policy=10 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=3 policy=11 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=2 policy=9 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=2 policy=10 bed_gaps=0 reads=2304 writes=512
+scale=1000 kind=2 policy=11 bed_gaps=0 reads=2304 writes=512
+PASS: 59554 ocean/lake pipeline, cave preservation and prior-bathymetry assertions; offline fixture, not live Minecraft.
+scale=500 mapped_kind=0 post_carver_bed_gaps=0 final_hydrology_populators=1
+scale=500 mapped_kind=2 post_carver_bed_gaps=0 final_hydrology_populators=1
+scale=500 mapped_kind=3 post_carver_bed_gaps=0 final_hydrology_populators=1
+scale=1000 mapped_kind=0 post_carver_bed_gaps=0 final_hydrology_populators=1
+scale=1000 mapped_kind=2 post_carver_bed_gaps=0 final_hydrology_populators=1
+scale=1000 mapped_kind=3 post_carver_bed_gaps=0 final_hydrology_populators=1
+PASS: 51966 hydrology pipeline/bank/seam/deep-cave/decoration/idempotence assertions at both scales. Injected-damage fixtures, not live Paper.
+PASS: 13 real-atlas failed-startup/install/refresh/cancel/in-flight/background-wait assertions; no live Paper.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.jline.nativ.JLineNativeLoader in an unnamed module (file:/C:/Users/DELL/Documents/Codex/2026-11-23/new-chat/earth-tools/libraries/org/jline/jline-native/3.27.1/jline-native-3.27.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+PASS: 103 installer streaming/resume/hash/format/file-safety/HTTPS-policy/config compatibility assertions. Fake transport; no public GitHub asset downloaded.
+PASS: 26 real-atlas production binding / legacy signature / coordinate API assertions; no server world creation.
+resident_cache_bytes=18001570
+PASS: 50 repeatable real-data sites across both scales; 4050 local samples; digest=1955761019900878890; elapsed_ms=1752.1541. Selector analysis only, not Minecraft chunk/render testing.

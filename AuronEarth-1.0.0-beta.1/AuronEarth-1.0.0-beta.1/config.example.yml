@@ -1,0 +1,14 @@
+# AuronEarth — essentials. Existing worlds and custom settings are preserved.
+# Restart Paper after changing world/loading settings. /earth help lists commands.
+config-version: 37
+world-name: earth
+spawn:
+  latitude: 30.0444
+  longitude: 31.2357
+data:
+  # Bounded geographic tile cache; 32–1024 MiB.
+  memory-cache-mib: 32
+multiverse:
+  auto-import: true
+world-loading:
+  auto-load: true

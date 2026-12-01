@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0-beta.1",
+  "changedJarEntries": [
+    "plugin.yml"
+  ],
+  "allClassBytesUnchanged": true,
+  "testing": "Metadata/ZIP/class parity checked; prior test results retained; no additional live verification"
+}
